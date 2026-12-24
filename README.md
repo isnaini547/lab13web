@@ -123,4 +123,4 @@ Selain itu, pengujian Lighthouse memberikan hasil Performance sebesar 100. Prakt
 
 
 ## bagian login
-!(login)[ss3/1.png)
+!(login)[ss3/1.png]
