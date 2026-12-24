@@ -5,7 +5,7 @@
 **Nama:** Isnaini  
 **Program Studi:** Teknik Informatika  
 **Mata Kuliah:** Pemrograman Web  
-**Praktikum:** 13
+
 
 ---
 
@@ -124,3 +124,47 @@ Selain itu, pengujian Lighthouse memberikan hasil Performance sebesar 100. Prakt
 
 ## bagian login
 ![login](ss3/1.png)
+
+
+## dashboard
+![dhsboard](ss3/2.png)
+
+
+## daftar artikel
+![artikel](ss3/3.png)
+
+
+## perncarian artikel
+![artikel](ss3/4.png)
+
+
+## perncarian kosong
+![kosong](ss3/5.png)
+
+
+## tambah artikel
+![tambah](ss3/6.png)
+
+
+## ubah artikel
+![ubah](ss3/7.png)
+
+
+## hapus artikel
+![hapus](ss3/8.png)
+
+
+## API succes
+![api](ss3/9.1.png)
+
+
+## network API
+![api](ss3/9.2.png)
+
+
+## Lighthouse
+![jjk](ss3/9.png)
+
+
+## network dashboard
+![jaiqi](ss3/9.3.png)
